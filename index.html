@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SHAGUN | Timeless Traditions</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#070709;
+  --panel:#0f0f14;
+  --gold:#e4b95b;
+  --muted:#9b9b9b;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:radial-gradient(circle at top, #151520, var(--bg));
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:18px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(7,7,9,0.65);
+  backdrop-filter:blur(14px);
+  z-index:1000;
+}
+
+nav h1{
+  font-family:'Cinzel',serif;
+  letter-spacing:6px;
+  font-size:22px;
+  color:var(--gold);
+}
+
+nav a{
+  color:#fff;
+  font-size:12px;
+  letter-spacing:2px;
+  text-decoration:none;
+  opacity:0.8;
+}
+
+/* HERO (TEXT ONLY) */
+.hero{
+  min-height:100vh;
+  padding:140px 8% 80px;
+  display:flex;
+  align-items:center;
+}
+
+.hero h2{
+  font-family:'Cinzel',serif;
+  font-size:62px;
+  line-height:1.05;
+}
+
+.hero h2 span{
+  color:var(--gold);
+}
+
+.hero p{
+  margin:26px 0 40px;
+  font-size:15px;
+  color:var(--muted);
+  max-width:520px;
+}
+
+.hero-btn{
+  padding:14px 42px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  background:transparent;
+  font-size:12px;
+  letter-spacing:3px;
+  transition:0.5s;
+}
+
+.hero-btn:hover{
+  background:var(--gold);
+  color:#000;
+  box-shadow:0 0 40px rgba(228,185,91,0.6);
+}
+
+/* SECTION */
+section{
+  padding:120px 8%;
+}
+
+.section-title{
+  font-family:'Cinzel',serif;
+  font-size:42px;
+  letter-spacing:4px;
+  margin-bottom:70px;
+  text-align:center;
+}
+
+/* PRODUCTS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:50px;
+}
+
+.product{
+  background:linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  border-radius:26px;
+  padding:18px;
+  position:relative;
+  backdrop-filter:blur(14px);
+  transition:0.6s;
+}
+
+.product:hover{
+  transform:translateY(-16px) scale(1.02);
+  box-shadow:0 30px 80px rgba(228,185,91,0.25);
+}
+
+.product img{
+  width:100%;
+  border-radius:20px;
+  margin-bottom:16px;
+}
+
+.price-tag{
+  position:absolute;
+  top:18px;
+  right:18px;
+  background:var(--gold);
+  color:#000;
+  font-size:12px;
+  padding:6px 14px;
+  border-radius:20px;
+  font-weight:500;
+}
+
+.product h3{
+  font-size:16px;
+  margin-bottom:6px;
+}
+
+.product p{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:14px;
+}
+
+/* ACTIONS */
+.actions{
+  display:flex;
+  gap:10px;
+}
+
+.actions button{
+  flex:1;
+  padding:10px;
+  font-size:11px;
+  border-radius:20px;
+  border:none;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.buy{
+  background:var(--gold);
+  color:#000;
+}
+
+.buy:hover{
+  box-shadow:0 0 30px rgba(228,185,91,0.6);
+}
+
+.cart{
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+}
+
+.cart:hover{
+  background:var(--gold);
+  color:#000;
+}
+
+/* CONTACT */
+.contact{
+  background:linear-gradient(135deg, rgba(228,185,91,0.15), rgba(255,255,255,0.03));
+  border-radius:40px;
+  padding:80px 8%;
+  text-align:center;
+}
+
+.contact h2{
+  font-family:'Cinzel',serif;
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.contact p{
+  font-size:14px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  padding:40px;
+  text-align:center;
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero h2{
+    font-size:46px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>SHAGUN</h1>
+  <a href="#collection">COLLECTION</a>
+</nav>
+
+<section class="hero">
+  <div>
+    <h2>Where <span>Tradition</span><br>Meets Prestige</h2>
+    <p>
+      SHAGUN celebrates Indian women through rich fabrics,
+      ceremonial silhouettes, and timeless craftsmanship.
+    </p>
+    <button class="hero-btn">EXPLORE</button>
+  </div>
+</section>
+
+<section id="collection">
+  <h2 class="section-title">COLLECTION</h2>
+
+  <div class="products">
+    <div class="product">
+      <span class="price-tag">₹499</span>
+      <img src="shagun5.png">
+      <h3>Lengha</h3>
+      <p>Rich weave, ceremonial elegance</p>
+      <div class="actions">
+        <button class="buy">BUY NOW</button>
+        <button class="cart">ADD TO CART</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <span class="price-tag">₹999</span>
+      <img src="shagun1.png">
+      <h3>Bridal Lehenga</h3>
+      <p>Royal bridal craftsmanship</p>
+      <div class="actions">
+        <button class="buy">BUY NOW</button>
+        <button class="cart">ADD TO CART</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <span class="price-tag">₹799</span>
+      <img src="shagun3.png">
+      <h3>Kurti Set</h3>
+      <p>Flowing elegance for festivities</p>
+      <div class="actions">
+        <button class="buy">BUY NOW</button>
+        <button class="cart">ADD TO CART</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Visit SHAGUN</h2>
+  <p>📍 GREEN AURA, 22, Mansarovar Rd, near KB ROYAL, Chandkheda, Ahmedabad, Gujarat 382470</p>
+  <p>📞 +91 98765 43210</p>
+  <p>📧 shagun.tradition@gmail.com</p>
+  <p>🕒 11 AM – 9 PM</p>
+</section>
+
+<footer>
+  © 2025 SHAGUN — Crafted for Celebrations
+</footer>
+
+</body>
+</html>
